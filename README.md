@@ -9,7 +9,7 @@ I'm a Data Specialist at Starmark Financial, and I'm studying for an Executive P
 ## Projects
 
 ### [InterviewTempo](https://interviewtempo.com)
-A website for practicing job interviews with an AI interviewer. Sign-up is by invite for now, and the code is private.
+A website for practicing job interviews with an AI interviewer. Sign-up is by invite for now, and the code is private. I wrote about [how I built it](https://medium.com/@khedekarskaustubh/teaching-an-ai-interviewer-not-to-make-things-up-3c4bd4fd9734).
 - Writes questions for your job, level, resume or a pasted job description, and asks a follow-up when an answer leaves something out
 - Scores each answer with reasons quoted from what you said, and tracks which skills improve over time
 - Takes typed or spoken answers, and runs live voice interviews over WebSockets
