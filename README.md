@@ -1,4 +1,4 @@
-# Kaustubh Khedekar
+# Kaustubh Sunil Khedekar
 
 I'm a data engineer in Philadelphia with 5+ years of experience in financial services, education and nonprofits. I build ETL pipelines, the monitoring and access controls around them, and AI tools that answer questions from real data. I mostly work in Python, SQL, Snowflake and AWS.
 
@@ -63,7 +63,7 @@ A SQL Server database for a streaming service, built by a team of five, with sto
 - Drove 3 major releases over 8 two-week sprints, from API versioning to testing and deployment
 
 ### Data Analyst Intern, Bridge to Calculus
-*June – December 2023*
+*June 2023 – December 2023*
 - Moved a 30-year dataset of 28,000+ records into a Snowflake data warehouse with a star schema
 - Built Tableau dashboards that forecast donations
 - Mentored 25 students in data analytics and Excel; 90% earned their certificate
