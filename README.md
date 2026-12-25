@@ -8,6 +8,19 @@ I'm a Data Specialist at Starmark Financial, and I'm studying for an Executive P
 
 ## Projects
 
+Four of these are live. Pick a picture to try one.
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://interviewtempo.com/example"><img src="images/interviewtempo.png" width="960" height="504" alt="InterviewTempo, showing an answer marked up with what worked and what was missing"></a><br><b>InterviewTempo:</b> an AI interviewer that explains every score</td>
+<td width="50%" valign="top"><a href="https://kaustubhk28.github.io/gait-recovery/dashboard/"><img src="images/gait-recovery.png" width="960" height="504" alt="A chart of 1,164 patients, most with no clear change once walking pace is taken into account"></a><br><b>Gait recovery:</b> are patients walking better, or only faster?</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://kaustubhk28.github.io/wearable-telemetry-pipeline/dashboard/"><img src="images/wearable-telemetry-pipeline.png" width="960" height="504" alt="A dashboard of 20 simulated fitness trackers and what they were doing each hour"></a><br><b>Wearable telemetry pipeline:</b> 20 simulated devices, from sensor to dashboard</td>
+<td width="50%" valign="top"><a href="https://kaustubhk28.github.io/every-ball-counts/"><img src="images/every-ball-counts.png" width="960" height="504" alt="A cricket match replay in which Punjab need 10 from 15 balls and go on to lose"></a><br><b>Every Ball Counts:</b> replay any IPL cricket match and watch the odds move</td>
+</tr>
+</table>
+
 ### [InterviewTempo](https://interviewtempo.com)
 A website for practicing job interviews with an AI interviewer. Sign-up is by invite for now, and the code is private. I wrote about [how I built it](https://medium.com/@khedekarskaustubh/teaching-an-ai-interviewer-not-to-make-things-up-3c4bd4fd9734).
 - Writes questions for your job, level, resume or a pasted job description, and asks a follow-up when an answer leaves something out
@@ -33,26 +46,18 @@ Simulates 20 fitness trackers and moves their readings through AWS to a dashboar
 
 *Python, FastAPI, Lambda, DynamoDB, S3, CloudWatch, CloudFormation, Docker*
 
-### [Daily stock report](https://github.com/Kaustubhk28/Stock-Market-Analysis)
-Emails subscribers a daily report on 20 large companies.
-- Runs in a Docker container on Lambda, started each morning by EventBridge
-- Covers trends from 7 days to 5 years, with moving averages, RSI and Bollinger Bands
-- Marks each stock as bullish, bearish or stable
-
-*Python, Lambda, ECR, EventBridge, SES, DynamoDB, Docker*
-
 ### [Every Ball Counts](https://github.com/Kaustubhk28/every-ball-counts)
 Replays any Indian Premier League cricket match since 2008 and shows each team's chance of winning after every ball. [Replay a match](https://kaustubhk28.github.io/every-ball-counts/).
-- Works out the score, wickets and runs needed after every ball with DuckDB and SQL
-- Halfway through a chase, the model picked the right winner 80% of the time in seasons it hadn't seen
-- GitHub Actions fetches new matches each morning during the season, then tests and republishes the page
+- Works out the score, wickets and runs needed after nearly 300,000 real balls, using SQL in DuckDB
+- Predicts the winner as a match unfolds. Halfway through a chase it was right 80% of the time, tested on 405 matches using only earlier seasons
+- Fetches new matches every morning during the season with GitHub Actions, and only updates the page if every test passes
 
-*Python, SQL, DuckDB, scikit-learn, GitHub Actions*
+*Python, SQL, DuckDB, scikit-learn, JavaScript, GitHub Actions*
 
-### [OTT subscription database](https://github.com/Kaustubhk28/OTT-Subscription-Model)
-A SQL Server database for a streaming service, built by a team of five, with stored procedures, encrypted customer data and a Tableau dashboard.
-
-*T-SQL, SQL Server, Tableau*
+### Earlier projects
+- **[Daily stock report](https://github.com/Kaustubhk28/Stock-Market-Analysis)** (2024): emailed subscribers a daily report on 20 large companies, with moving averages, RSI and Bollinger Bands. It ran in a Docker container on AWS Lambda, started each morning by EventBridge. *Python, Lambda, ECR, EventBridge, SES, DynamoDB, Docker*
+- **[OTT subscription database](https://github.com/Kaustubhk28/OTT-Subscription-Model)**: a SQL Server database for a streaming service, built by a team of five, with stored procedures, encrypted customer data and a [Tableau dashboard](https://public.tableau.com/app/profile/kaustubh.khedekar/viz/OTTSubscriptionBasedModel-Netflix/Netflix). *T-SQL, SQL Server, Tableau*
+- **[IPL cricket chatbot](https://github.com/Kaustubhk28/SQL-GPT)** (2024, retired): turned questions in plain English into SQL. Every Ball Counts replaced it. *Python, Snowflake, LangChain, GPT-4, Streamlit*
 
 ## Experience
 
@@ -104,4 +109,4 @@ A SQL Server database for a streaming service, built by a team of five, with sto
 
 [LinkedIn](https://www.linkedin.com/in/kaustubhsk) · [Portfolio](https://kaustubhk28.github.io) · [InterviewTempo](https://interviewtempo.com) · [Email](mailto:khedekarskaustubh@gmail.com) · [Tableau](https://public.tableau.com/app/profile/kaustubh.khedekar/vizzes) · [Medium](https://medium.com/@khedekarskaustubh)
 
-Away from the keyboard, I'm usually stargazing or photographing the night sky.
+Away from the keyboard, I'm usually stargazing, hiking, cycling, playing cricket, table tennis or badminton, or blundering at chess.
