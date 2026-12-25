@@ -26,12 +26,12 @@ A website for practicing job interviews with an AI interviewer. Sign-up is by in
 *Python, FastAPI, PostgreSQL, Redis, React, Docker, GitHub Actions, Claude API*
 
 ### [Wearable telemetry pipeline](https://github.com/Kaustubhk28/wearable-telemetry-pipeline)
-Simulates a fleet of fitness trackers and moves their readings through AWS.
+Simulates 20 fitness trackers and moves their readings through AWS to a dashboard. [Open the dashboard demo](https://kaustubhk28.github.io/wearable-telemetry-pipeline/dashboard/).
 - A Lambda function writes new readings to DynamoDB and archives them to S3 by hour
 - An API checks incoming readings, saves them and answers queries by device and time
-- 111 automated tests run against mocked AWS services
+- 143 automated tests run against simulated AWS services
 
-*Python, FastAPI, Lambda, DynamoDB, S3, CloudWatch, Docker*
+*Python, FastAPI, Lambda, DynamoDB, S3, CloudWatch, CloudFormation, Docker*
 
 ### [Daily stock report](https://github.com/Kaustubhk28/Stock-Market-Analysis)
 Emails subscribers a daily report on 20 large companies.
