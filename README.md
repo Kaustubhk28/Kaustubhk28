@@ -41,12 +41,13 @@ Emails subscribers a daily report on 20 large companies.
 
 *Python, Lambda, ECR, EventBridge, SES, DynamoDB, Docker*
 
-### [IPL cricket chatbot](https://github.com/Kaustubhk28/SQL-GPT)
-Ask about 17 seasons of Indian Premier League cricket in plain English.
-- GPT-4 turns the question into SQL, which runs on Snowflake
-- Shows the result as a table you can download
+### [Every Ball Counts](https://github.com/Kaustubhk28/every-ball-counts)
+Replays any Indian Premier League cricket match since 2008 and shows each team's chance of winning after every ball. [Replay a match](https://kaustubhk28.github.io/every-ball-counts/).
+- Works out the score, wickets and runs needed after every ball with DuckDB and SQL
+- Halfway through a chase, the model picked the right winner 80% of the time in seasons it hadn't seen
+- GitHub Actions fetches new matches each morning during the season, then tests and republishes the page
 
-*Python, Snowflake, LangChain, OpenAI, Streamlit*
+*Python, SQL, DuckDB, scikit-learn, GitHub Actions*
 
 ### [OTT subscription database](https://github.com/Kaustubhk28/OTT-Subscription-Model)
 A SQL Server database for a streaming service, built by a team of five, with stored procedures, encrypted customer data and a Tableau dashboard.
@@ -86,7 +87,7 @@ A SQL Server database for a streaming service, built by a team of five, with sto
 
 - **Data engineering:** ETL and ELT, dbt, SFTP and REST integrations, data validation, pipeline monitoring, star schemas, access control
 - **Languages:** Python (pandas, Flask, FastAPI, Streamlit), SQL, JavaScript
-- **Databases:** PostgreSQL, Snowflake, SQL Server, MySQL, DynamoDB
+- **Databases:** PostgreSQL, Snowflake, DuckDB, SQL Server, MySQL, DynamoDB
 - **Cloud:** AWS (Lambda, S3, EC2, RDS, DynamoDB, EventBridge, CloudWatch, SES), Azure
 - **AI:** RAG, hybrid search, Claude API, GPT-4, LangChain, SBERT, ChromaDB, Ollama
 - **Tools:** Docker, Git, GitHub Actions, pytest, Ruff, Airflow, Alteryx
