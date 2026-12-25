@@ -8,11 +8,12 @@ I'm a Data Specialist at Starmark Financial, and I'm studying for an Executive P
 
 ## Projects
 
-Five of these are live. Pick a picture to try one.
+Six of these are live. Pick a picture to try one.
 
 <table>
 <tr>
-<td colspan="2" valign="top"><a href="https://interviewtempo.com/example"><img src="images/interviewtempo.png" width="960" height="504" alt="InterviewTempo, showing an answer marked up with what worked and what was missing"></a><br><b>InterviewTempo:</b> an AI interviewer that explains every score</td>
+<td width="50%" valign="top"><a href="https://interviewtempo.com/example"><img src="images/interviewtempo.png" width="960" height="504" alt="InterviewTempo, showing an answer marked up with what worked and what was missing"></a><br><b>InterviewTempo:</b> an AI interviewer that explains every score</td>
+<td width="50%" valign="top"><a href="https://kaustubhk28.github.io/where-did-the-stars-go/"><img src="images/where-did-the-stars-go.png" width="960" height="504" alt="The sky from Philadelphia, with about 65 stars, beside a truly dark sky with about 2,500"></a><br><b>Where did the stars go?</b> Your city's sky beside a truly dark one</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://kaustubhk28.github.io/gait-recovery/dashboard/"><img src="images/gait-recovery.png" width="960" height="504" alt="A chart of 1,164 patients, most with no clear change once walking pace is taken into account"></a><br><b>Gait recovery:</b> are patients walking better, or only faster?</td>
@@ -32,6 +33,14 @@ A website for practicing job interviews with an AI interviewer. Sign-up is by in
 - Runs on Google Cloud behind Cloudflare, with automated tests on every change and daily limits on AI use
 
 *Python, FastAPI, PostgreSQL, Redis, React, Docker, GitHub Actions, Claude API*
+
+### [Where did the stars go?](https://github.com/Kaustubhk28/where-did-the-stars-go)
+Compares the stars people see from 221 cities with a truly dark sky, using 15 years of reports from volunteers. [See your city's sky](https://kaustubhk28.github.io/where-did-the-stars-go/).
+- Cleans 267,971 reports with SQL in DuckDB. In 60% of them the universal time had been worked out backwards, which made night look like day
+- Compares each place with itself. People report fewer stars than in 2011, but not where someone carried a light meter, so the reports alone can't show how much of the fall is the sky
+- Draws tonight's sky for the city you pick, and checks clouds, moonlight and darkness to say if it's a good night for stars
+
+*Python, SQL, DuckDB, NumPy, JavaScript, GitHub Actions*
 
 ### [Gait recovery](https://github.com/Kaustubhk28/gait-recovery)
 Checks whether patients recovering from a leg injury are walking better, or only walking faster. It uses 75,732 real force plate recordings from a public dataset. [Open the dashboard](https://kaustubhk28.github.io/gait-recovery/dashboard/).
