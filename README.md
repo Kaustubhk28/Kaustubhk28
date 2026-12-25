@@ -8,16 +8,19 @@ I'm a Data Specialist at Starmark Financial, and I'm studying for an Executive P
 
 ## Projects
 
-Four of these are live. Pick a picture to try one.
+Five of these are live. Pick a picture to try one.
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://interviewtempo.com/example"><img src="images/interviewtempo.png" width="960" height="504" alt="InterviewTempo, showing an answer marked up with what worked and what was missing"></a><br><b>InterviewTempo:</b> an AI interviewer that explains every score</td>
-<td width="50%" valign="top"><a href="https://kaustubhk28.github.io/gait-recovery/dashboard/"><img src="images/gait-recovery.png" width="960" height="504" alt="A chart of 1,164 patients, most with no clear change once walking pace is taken into account"></a><br><b>Gait recovery:</b> are patients walking better, or only faster?</td>
+<td colspan="2" valign="top"><a href="https://interviewtempo.com/example"><img src="images/interviewtempo.png" width="960" height="504" alt="InterviewTempo, showing an answer marked up with what worked and what was missing"></a><br><b>InterviewTempo:</b> an AI interviewer that explains every score</td>
 </tr>
 <tr>
+<td width="50%" valign="top"><a href="https://kaustubhk28.github.io/gait-recovery/dashboard/"><img src="images/gait-recovery.png" width="960" height="504" alt="A chart of 1,164 patients, most with no clear change once walking pace is taken into account"></a><br><b>Gait recovery:</b> are patients walking better, or only faster?</td>
 <td width="50%" valign="top"><a href="https://kaustubhk28.github.io/wearable-telemetry-pipeline/dashboard/"><img src="images/wearable-telemetry-pipeline.png" width="960" height="504" alt="A dashboard of 20 simulated fitness trackers and what they were doing each hour"></a><br><b>Wearable telemetry pipeline:</b> 20 simulated devices, from sensor to dashboard</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="https://kaustubhk28.github.io/every-ball-counts/"><img src="images/every-ball-counts.png" width="960" height="504" alt="A cricket match replay in which Punjab need 10 from 15 balls and go on to lose"></a><br><b>Every Ball Counts:</b> replay any IPL cricket match and watch the odds move</td>
+<td width="50%" valign="top"><a href="https://kaustubhk28.github.io/stocks-from-scratch/"><img src="images/stocks-from-scratch.png" width="960" height="504" alt="NVIDIA's sales and profit by year, with each number explained in a sentence"></a><br><b>Stocks from Scratch:</b> real company numbers, explained for beginners</td>
 </tr>
 </table>
 
@@ -54,8 +57,16 @@ Replays any Indian Premier League cricket match since 2008 and shows each team's
 
 *Python, SQL, DuckDB, scikit-learn, JavaScript, GitHub Actions*
 
+### [Stocks from Scratch](https://github.com/Kaustubhk28/stocks-from-scratch)
+Shows beginners how stocks work, using real sales and profit from 20 large companies. Tap a tricky word to see what it means. [Open the page](https://kaustubhk28.github.io/stocks-from-scratch/).
+- Cleans official company filings with SQL in DuckDB. Companies have used five different labels for sales, and some change old numbers years later
+- Turns a price file you download into charts of moving averages, Bollinger Bands and RSI, without uploading it anywhere
+- Replaces a daily email report I ran on five AWS services in 2024. The AWS version now needs two, Lambda and S3, and runs only when I start it
+
+*Python, SQL, DuckDB, JavaScript, Lambda, S3, CloudFormation, GitHub Actions*
+
 ### Earlier projects
-- **[Daily stock report](https://github.com/Kaustubhk28/Stock-Market-Analysis)** (2024): emailed subscribers a daily report on 20 large companies, with moving averages, RSI and Bollinger Bands. It ran in a Docker container on AWS Lambda, started each morning by EventBridge. *Python, Lambda, ECR, EventBridge, SES, DynamoDB, Docker*
+- **[Daily stock report](https://github.com/Kaustubhk28/Stock-Market-Analysis)** (2024): emailed subscribers a daily report on 20 large companies, from a Docker container on AWS Lambda that EventBridge started each morning. Stocks from Scratch replaced it. *Python, Lambda, ECR, EventBridge, SES, DynamoDB, Docker*
 - **[OTT subscription database](https://github.com/Kaustubhk28/OTT-Subscription-Model)**: a SQL Server database for a streaming service, built by a team of five, with stored procedures, encrypted customer data and a [Tableau dashboard](https://public.tableau.com/app/profile/kaustubh.khedekar/viz/OTTSubscriptionBasedModel-Netflix/Netflix). *T-SQL, SQL Server, Tableau*
 - **[IPL cricket chatbot](https://github.com/Kaustubhk28/SQL-GPT)** (2024, retired): turned questions in plain English into SQL. Every Ball Counts replaced it. *Python, Snowflake, LangChain, GPT-4, Streamlit*
 
