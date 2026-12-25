@@ -1,26 +1,98 @@
-# Hi there 👋
+# Kaustubh Khedekar
 
-💻 **Data Analyst | Data Engineer** with a strong foundation in **ETL development, cloud platforms, and data visualization**  
-💼 Currently at **Starmark Financial LLC**  
+I'm a data engineer in Philadelphia with 5+ years of experience in financial services, education and nonprofits. I build ETL pipelines, the monitoring and access controls around them, and AI tools that answer questions from real data. I mostly work in Python, SQL, Snowflake and AWS.
 
-💡 **Key Expertise**:
-- Cloud Platforms: **AWS Certified (Solutions Architect Associate, Cloud Practitioner)** | **Amazon Redshift** | **Snowflake**
-- ETL Tools: **Alteryx** | **SSIS** | **Airflow**
-- Programming & Analytics: **Python (pandas, Streamlit)** | **SQL** | **Tableau** | **PowerBi**| **Amazon QuickSight**
-- Database Management: **PostgreSQL** | **SQL Server** | **MySQL** | **DynamoDB**
-- DevOps: **Docker** | **Github Actions**
+I'm a Data Specialist at Starmark Financial, and I'm studying for an Executive PhD in Information Technology, specializing in AI.
 
-📚 **Certifications**:
-- AWS Certified Solutions Architect Associate | Cloud Practitioner  
+[Projects](#projects) · [Experience](#experience) · [Skills](#skills) · [Education](#education-and-certifications) · [Get in touch](#get-in-touch)
 
-🎯 **Projects**:
-- **Chatbot Application**: Built using Streamlit, BERT model, hosted on Linode. Integrated PII extraction, automated database workflows, and deployed KPIs analytics.
-- **Stock Market Analysis**: Developed using Vantage API, AWS SES, and DynamoDB. Automated daily HTML reports using **AWS Lambda** and **EventBridge**.
-- **GitHub Portfolio**: Includes guided projects like **COVID Portfolio** and **Nashville Housing SQL Data Cleaning**.
+## Projects
 
-🌱 I’m looking for opportunities in **Data Engineering, Cloud Development, or Business Intelligence**.  
-📬 Reach out to me: **khedekarskaustubh@gmail.com**  
-📋 Check out more details: [My Resume](https://github.com/Kaustubhk28/Resume/blob/main/Kaustubh_Khedekar_Resume.pdf)  
+### [InterviewTempo](https://interviewtempo.com)
+A website for practicing job interviews with an AI interviewer. Sign-up is by invite for now, and the code is private.
+- Writes questions for your job, level, resume or a pasted job description, and asks a follow-up when an answer leaves something out
+- Scores each answer with reasons quoted from what you said, and tracks which skills improve over time
+- Takes typed or spoken answers, and runs live voice interviews over WebSockets
+- Runs on Google Cloud behind Cloudflare, with automated tests on every change and daily limits on AI use
 
-😄 Pronouns: He/Him  
-✨ Fun Facts: Passionate about **stargazing** and **astrophotography**.  
+*Python, FastAPI, PostgreSQL, Redis, React, Docker, GitHub Actions, Claude API*
+
+### [Wearable telemetry pipeline](https://github.com/Kaustubhk28/wearable-telemetry-pipeline)
+Simulates a fleet of fitness trackers and moves their readings through AWS.
+- A Lambda function writes new readings to DynamoDB and archives them to S3 by hour
+- An API checks incoming readings, saves them and answers queries by device and time
+- 111 automated tests run against mocked AWS services
+
+*Python, FastAPI, Lambda, DynamoDB, S3, CloudWatch, Docker*
+
+### [Daily stock report](https://github.com/Kaustubhk28/Stock-Market-Analysis)
+Emails subscribers a daily report on 20 large companies.
+- Runs in a Docker container on Lambda, started each morning by EventBridge
+- Covers trends from 7 days to 5 years, with moving averages, RSI and Bollinger Bands
+- Marks each stock as bullish, bearish or stable
+
+*Python, Lambda, ECR, EventBridge, SES, DynamoDB, Docker*
+
+### [IPL cricket chatbot](https://github.com/Kaustubhk28/SQL-GPT)
+Ask about 17 seasons of Indian Premier League cricket in plain English.
+- GPT-4 turns the question into SQL, which runs on Snowflake
+- Shows the result as a table you can download
+
+*Python, Snowflake, LangChain, OpenAI, Streamlit*
+
+### [OTT subscription database](https://github.com/Kaustubhk28/OTT-Subscription-Model)
+A SQL Server database for a streaming service, built by a team of five, with stored procedures, encrypted customer data and a Tableau dashboard.
+
+*T-SQL, SQL Server, Tableau*
+
+## Experience
+
+### Data Specialist, Starmark Financial
+*February 2025 – present*
+- **Pipelines:** own the ETL layer for 12+ vendor and API integrations, loading 10K+ payment records a month into PostgreSQL, 99% of them cleanly
+- **AI assistant:** built an assistant on the Claude API that answers leadership's questions from live reports and documents. It replaced a self-hosted chatbot I'd built earlier and cut response time from over 60 seconds to 7. It checks permissions, leaves out personal data and records every answer
+- **Monitoring:** standardized logging across 70 scheduled jobs, with email alerts and a dashboard, replacing 30 minutes a day of checking logs by hand
+- **CI/CD:** set up version control and releases with GitHub Actions, with required tests and code review, cutting deployment errors by 95%
+- **Data governance:** expanded access control from 3 roles to 7 levels with row-level filtering, and helped pass a SOC 2 audit
+- **Reporting:** built 15+ self-service dashboards, and a letter tool that saves 20 hours a week of manual drafting
+
+### Data Analyst, KeelWorks Foundation
+*February 2024 – January 2025*
+- Built an FAQ chatbot with FastAPI and SBERT that covers 150+ topics, cutting response times by 30%
+- Built an API that finds personal details in 50+ applications a month, cutting manual review by 40%
+- Drove 3 major releases over 8 two-week sprints, from API versioning to testing and deployment
+
+### Data Analyst Intern, Bridge to Calculus
+*June – December 2023*
+- Moved a 30-year dataset of 28,000+ records into a Snowflake data warehouse with a star schema
+- Built Tableau dashboards that forecast donations
+- Mentored 25 students in data analytics and Excel; 90% earned their certificate
+
+### Data Analyst and Trainer, Robokart
+*December 2019 – August 2021*
+- Ran Alteryx ETL workflows across 3 sources and 10,000+ student records, with 99.5% accuracy
+- Built Power BI dashboards to track training results
+- Taught Python, JavaScript and robotics to 30+ students
+
+## Skills
+
+- **Data engineering:** ETL and ELT, SFTP and REST integrations, data validation, pipeline monitoring, star schemas, access control
+- **Languages:** Python (pandas, Flask, FastAPI, Streamlit), SQL, JavaScript
+- **Databases:** PostgreSQL, Snowflake, SQL Server, MySQL, DynamoDB
+- **Cloud:** AWS (Lambda, S3, EC2, RDS, DynamoDB, EventBridge, CloudWatch, SES), Azure
+- **AI:** RAG, hybrid search, Claude API, GPT-4, LangChain, SBERT, ChromaDB, Ollama
+- **Tools:** Docker, Git, GitHub Actions, pytest, Ruff, Airflow, Alteryx
+- **Analysis and dashboards:** Tableau, Power BI, SciPy, statsmodels, time series, A/B testing
+
+## Education and certifications
+
+- **Executive PhD in Information Technology (AI)**, University of the Cumberlands, started 2026
+- **M.S. in Industrial Engineering**, Northeastern University, 2023, GPA 3.7
+- **B.E. in Mechanical Engineering**, A. P. Shah Institute of Technology, 2019
+- **AWS Certified:** Solutions Architect – Associate, and Cloud Practitioner
+
+## Get in touch
+
+[LinkedIn](https://www.linkedin.com/in/kaustubhsk) · [Email](mailto:khedekarskaustubh@gmail.com) · [Tableau](https://public.tableau.com/app/profile/kaustubh.khedekar/vizzes) · [Medium](https://medium.com/@khedekarskaustubh)
+
+Away from the keyboard, I'm usually stargazing or photographing the night sky.
