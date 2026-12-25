@@ -29,7 +29,7 @@ Checks whether patients recovering from a leg injury are walking better, or only
 Simulates 20 fitness trackers and moves their readings through AWS to a dashboard. [Open the dashboard demo](https://kaustubhk28.github.io/wearable-telemetry-pipeline/dashboard/).
 - A Lambda function writes new readings to DynamoDB and archives them to S3 by hour
 - An API checks incoming readings, saves them and answers queries by device and time
-- 143 automated tests run against simulated AWS services
+- 154 automated tests run against simulated AWS services
 
 *Python, FastAPI, Lambda, DynamoDB, S3, CloudWatch, CloudFormation, Docker*
 
