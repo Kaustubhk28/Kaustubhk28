@@ -8,6 +8,14 @@ I'm a Data Specialist at Starmark Financial, and I'm studying for an Executive P
 
 ## Projects
 
+### [Gait recovery](https://github.com/Kaustubhk28/gait-recovery)
+Checks whether patients recovering from a leg injury are walking better, or only walking faster. It uses 75,732 real force plate recordings from a public dataset. [Open the dashboard](https://kaustubhk28.github.io/gait-recovery/dashboard/).
+- Compares each patient with healthy people walking at the same pace. Of the 287 patients who looked clearly better before that correction, 40% no longer did
+- Finds the same mistake in machine learning: a model that ranked patients above healthy people 97% of the time also called 68% of healthy slow walkers injured. Correcting for pace cut that to 22%
+- Checks the recordings in Python, works out the results with dbt in PostgreSQL, and updates the dashboard only if every dbt test passes
+
+*Python, SQL, dbt, PostgreSQL, scikit-learn, Docker, GitHub Actions*
+
 ### [InterviewTempo](https://interviewtempo.com)
 A website for practicing job interviews with an AI interviewer. Sign-up is by invite for now, and the code is private. I wrote about [how I built it](https://medium.com/@khedekarskaustubh/teaching-an-ai-interviewer-not-to-make-things-up-3c4bd4fd9734).
 - Writes questions for your job, level, resume or a pasted job description, and asks a follow-up when an answer leaves something out
@@ -76,13 +84,13 @@ A SQL Server database for a streaming service, built by a team of five, with sto
 
 ## Skills
 
-- **Data engineering:** ETL and ELT, SFTP and REST integrations, data validation, pipeline monitoring, star schemas, access control
+- **Data engineering:** ETL and ELT, dbt, SFTP and REST integrations, data validation, pipeline monitoring, star schemas, access control
 - **Languages:** Python (pandas, Flask, FastAPI, Streamlit), SQL, JavaScript
 - **Databases:** PostgreSQL, Snowflake, SQL Server, MySQL, DynamoDB
 - **Cloud:** AWS (Lambda, S3, EC2, RDS, DynamoDB, EventBridge, CloudWatch, SES), Azure
 - **AI:** RAG, hybrid search, Claude API, GPT-4, LangChain, SBERT, ChromaDB, Ollama
 - **Tools:** Docker, Git, GitHub Actions, pytest, Ruff, Airflow, Alteryx
-- **Analysis and dashboards:** Tableau, Power BI, SciPy, statsmodels, time series, A/B testing
+- **Analysis and dashboards:** Tableau, Power BI, scikit-learn, SciPy, statsmodels, time series, A/B testing
 
 ## Education and certifications
 
