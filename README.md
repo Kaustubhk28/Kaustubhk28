@@ -35,7 +35,7 @@ A website for practicing job interviews with an AI interviewer. Sign-up is by in
 *Python, FastAPI, PostgreSQL, Redis, React, Docker, GitHub Actions, Claude API*
 
 ### [Where did the stars go?](https://github.com/Kaustubhk28/where-did-the-stars-go)
-Compares the stars people see from 221 cities with a truly dark sky, using 15 years of reports from volunteers. [See your city's sky](https://kaustubhk28.github.io/where-did-the-stars-go/).
+Compares the stars people see from 221 cities with a truly dark sky, using 15 years of reports from volunteers. [See your city's sky](https://kaustubhk28.github.io/where-did-the-stars-go/). I wrote about [the story behind it](https://medium.com/@khedekarskaustubh/the-stars-are-disappearing-unless-you-bring-a-light-meter-e2114cd53131).
 - Cleans 267,971 reports with SQL in DuckDB. In 60% of them the universal time had been worked out backwards, which made night look like day
 - Compares each place with itself. People report fewer stars than in 2011, but not where someone carried a light meter, so the reports alone can't show how much of the fall is the sky
 - Draws tonight's sky for the city you pick, and checks clouds, moonlight and darkness to say if it's a good night for stars
