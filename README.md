@@ -93,6 +93,6 @@ A SQL Server database for a streaming service, built by a team of five, with sto
 
 ## Get in touch
 
-[LinkedIn](https://www.linkedin.com/in/kaustubhsk) · [Email](mailto:khedekarskaustubh@gmail.com) · [Tableau](https://public.tableau.com/app/profile/kaustubh.khedekar/vizzes) · [Medium](https://medium.com/@khedekarskaustubh)
+[LinkedIn](https://www.linkedin.com/in/kaustubhsk) · [Portfolio](https://kaustubhk28.github.io) · [InterviewTempo](https://interviewtempo.com) · [Email](mailto:khedekarskaustubh@gmail.com) · [Tableau](https://public.tableau.com/app/profile/kaustubh.khedekar/vizzes) · [Medium](https://medium.com/@khedekarskaustubh)
 
 Away from the keyboard, I'm usually stargazing or photographing the night sky.
