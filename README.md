@@ -43,9 +43,10 @@ Compares the stars people see from 221 cities with a truly dark sky, using 15 ye
 *Python, SQL, DuckDB, NumPy, JavaScript, GitHub Actions*
 
 ### [Gait recovery](https://github.com/Kaustubhk28/gait-recovery)
-Checks whether patients recovering from a leg injury are walking better, or only walking faster. It uses 75,732 real force plate recordings from a public dataset. [Open the dashboard](https://kaustubhk28.github.io/gait-recovery/dashboard/).
-- Compares each patient with healthy people walking at the same pace. Of the 287 patients who looked clearly better before that correction, 40% no longer did
-- Finds the same mistake in machine learning: a model that ranked patients above healthy people 97% of the time also called 68% of healthy slow walkers injured. Correcting for pace cut that to 22%
+Checks whether patients recovering from a leg injury are really walking better, and how close they are to normal, using 75,732 real force plate recordings. A second part measures squats, lunges and hurdle steps with a depth camera and no markers. [Open the dashboard](https://kaustubhk28.github.io/gait-recovery/dashboard/) or [the camera part](https://kaustubhk28.github.io/gait-recovery/dashboard/#camera).
+- Compares each patient with healthy people walking at the same pace. That mattered: 40% of the patients who had looked clearly better no longer did, and a model that ignored pace called 68% of healthy slow walkers injured
+- Works out a normal range and tests it in a second lab. It flagged 20% of healthy steps there instead of 5%, so it needs checking before anyone uses it somewhere new
+- Turns Azure Kinect recordings into joint angles. Two cameras filming the same squat disagreed by more than a real change for 11 of 44 people
 - Checks the recordings in Python, works out the results with dbt in PostgreSQL, and updates the dashboard only if every dbt test passes
 
 *Python, SQL, dbt, PostgreSQL, scikit-learn, Docker, GitHub Actions*
